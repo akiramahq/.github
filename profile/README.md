@@ -2,62 +2,48 @@
 
 # Akirama
 
-### Structured mental arithmetic practice, guided by soroban methodology
+**Mental arithmetic practice, from soroban basics to square roots**
 
-Akirama helps learners build mental arithmetic skills step by step with
-exercises matched to what they have already learned.
+Akirama is a web app for individual practice and group competitions.
+Early access is available in Ukrainian and English.
 
-[Website](https://akirama.app)
+[Visit Akirama](https://akirama.app) · [Join the waitlist](https://akirama.app/en/waitlist)
 
 </div>
 
-## Better practice, not random exercises
+## What you can practice
 
-Mental arithmetic develops through methods learned in a deliberate order.
-Akirama turns that curriculum into guided practice: exercises are matched to
-the learner's stage, generated reproducibly, and independently checked before
-use.
+| Section | Example | What you can choose |
+| --- | --- | --- |
+| Addition and subtraction | 4 + 3 | Soroban method, number of terms and pace |
+| Multiplication | 98 × 7 | One of 18 topics or a custom set of digits for each factor |
+| Division without remainders | 84 ÷ 7 | The number of digits in the dividend and divisor |
+| Powers | 12² or 4³ | Squares or cubes and the number of digits in the answer |
+| Square roots | √14,400 | The number of digits in the answer |
 
-## How Akirama helps
+## How soroban practice works
 
-- **The right exercise at the right time** — practice uses only methods
-  available at the learner's current stage.
-- **A clear learning path** — addition and subtraction progress through the
-  Simple, Little Friends, Big Friends, and Family soroban methods.
-- **Exercises learners can trust** — every generated chain is independently
-  validated.
-- **Consistent practice** — versioned rules and deterministic generation make
-  exercises reproducible.
-- **Explainable by design** — each action can be traced back to the soroban
-  method it uses.
+On a soroban (Japanese abacus), you can add 3 to 4 by adding 5 and
+then taking away 2. This is one of the **Little Friends** techniques.
 
-## Where we are today
+Addition and subtraction progress from **Simple** through **Little Friends**,
+**Big Friends** and **Family**, with numbers from one to four digits. Akirama
+can reproduce each generated sequence. An independent check verifies that
+every step uses a method allowed for the selected topic.
 
-The learning engine currently supports addition and subtraction from one to
-four digits across the full implemented soroban progression.
+## Personal practice and competitions
 
-Akirama is in active product development. We are building the learner-facing
-practice experience around this foundation, including learner profiles,
-sessions, progress tracking, and a dedicated web application. Multiplication
-and division are planned for later stages.
-
-## What we believe
-
-- **Pedagogy comes first.** Learning rules guide the technology, not the other
-  way around.
-- **Correctness is part of the product.** An exercise should be verified, not
-  merely generated.
-- **Progress should be structured.** Practice should build on methods the
-  learner already understands.
-- **The experience should stay clear.** Technical complexity belongs behind
-  the learning experience.
+- **Set your pace.** For addition and subtraction, see the whole expression
+  or follow one number at a time. You can also listen to the numbers
+  for supported topics and speeds.
+- **Track your progress.** Get immediate feedback, retry exercises and resume
+  unfinished sessions. The Progress page shows your session history and
+  separates first-attempt accuracy from accuracy on retries.
+- **Play together.** Run a competition in any of the five sections on one
+  device. Give everyone the same problems or adjust the settings for each
+  player, then review the results round by round.
 
 ## About the project
 
 Akirama is a privately developed, proprietary product. Its source code is not
 distributed under an open-source license.
-
----
-
-We are building toward a focused and dependable practice experience for mental
-arithmetic learners.
