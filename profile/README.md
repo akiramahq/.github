@@ -2,46 +2,64 @@
 
 # Akirama
 
-**Mental arithmetic practice, from soroban basics to square roots**
+**From moving beads to mental math**
 
-Akirama is a web app for individual practice and group competitions.
-Early access is available in Ukrainian and English.
+Akirama is a web app for learning and teaching mental arithmetic with a soroban, the Japanese abacus.
+Children and adults can try a guided lesson without signing in.
+The app runs in English and Ukrainian on phones, tablets and computers.
 
-[Visit Akirama](https://akirama.app) · [Join the waitlist](https://akirama.app/en/waitlist)
+[Try it in English](https://akirama.app/en) · [Try it in Ukrainian](https://akirama.app/uk) · [Join the early access waitlist](https://akirama.app/en/waitlist)
 
 </div>
 
-## What you can practice
-
-| Section | Example | What you can choose |
-| --- | --- | --- |
-| Addition and subtraction | 4 + 3 | Soroban method, number of terms and pace |
-| Multiplication | 98 × 7 | One of 18 topics or a custom set of digits for each factor |
-| Division without remainders | 84 ÷ 7 | The number of digits in the dividend and divisor |
-| Powers | 12² or 4³ | Squares or cubes and the number of digits in the answer |
-| Square roots | √14,400 | The number of digits in the answer |
-
 ## How soroban practice works
 
-On a soroban (Japanese abacus), you can add 3 to 4 by adding 5 and
-then taking away 2. This is one of the **Little Friends** techniques.
+Try **4 + 3** on the rightmost rod. Move all four lower beads up to the bar
+to show 4. To add 3, slide the upper bead (worth five) down to the bar and
+move two lower beads away. You get **4 + 5 − 2 = 7**.
+
+This is one of the **Little Friends** techniques. With practice, you can
+picture the same moves in your head.
 
 Addition and subtraction progress from **Simple** through **Little Friends**,
 **Big Friends** and **Family**, with numbers from one to four digits. Akirama
 can reproduce each generated sequence. An independent check verifies that
 every step uses a method allowed for the selected topic.
 
-## Personal practice and competitions
+## What you can practice
 
-- **Set your pace.** For addition and subtraction, see the whole expression
-  or follow one number at a time. You can also listen to the numbers
-  for supported topics and speeds.
-- **Track your progress.** Get immediate feedback, retry exercises and resume
-  unfinished sessions. The Progress page shows your session history and
-  separates first-attempt accuracy from accuracy on retries.
-- **Play together.** Run a competition in any of the five sections on one
-  device. Give everyone the same problems or adjust the settings for each
-  player, then review the results round by round.
+| Section | Example | Practice settings |
+| --- | --- | --- |
+| Addition and subtraction | 4 + 3 | Soroban method, number of terms and pace |
+| Multiplication | 98 × 7 | 18 topics or a custom set of digits for each factor |
+| Division without remainders | 84 ÷ 7 | The number of digits in the dividend and divisor |
+| Powers | 12² or 4³ | Squares or cubes and the number of digits in the answer |
+| Square roots | √14,400 | The number of digits in the answer |
+
+## In the classroom
+
+**Teachers** invite students by email, organize groups and assign practice to
+one student, several students or a whole group. Reports show each student's
+completion rate, accuracy and response time. Teachers can also practice on
+their own or demonstrate exercises in class.
+
+**Students** open assignments in **My class**, get immediate feedback, retry
+problems and resume unfinished work. In **Progress**, they can review past
+sessions and compare their accuracy on first attempts and retries.
+
+For addition and subtraction, students can adjust the pace, see the whole
+expression or follow one number at a time. They can also listen to the
+numbers for supported topics and speeds.
+
+## Competitions and games
+
+- **Classroom competitions.** Teachers can host a competition in any of the
+  five sections on one device. They can give everyone the same problems,
+  adjust settings for individual players and review results round by round.
+  Only the teacher needs an account.
+- **Tangram.** Teachers and enrolled students can use seven pieces to build
+  15 shapes. They can play between lessons without affecting practice
+  statistics or classroom reports.
 
 ## About the project
 
